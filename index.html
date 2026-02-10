@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors AI Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>🎮 Rock Paper Scissors AI</h1>
+    <p>Play against Computer with Smart AI 🤖</p>
+
+    <!-- Score Board -->
+    <div class="score-board">
+      <div class="score">
+        <h2>You</h2>
+        <p id="userScore">0</p>
+      </div>
+
+      <div class="score">
+        <h2>Computer</h2>
+        <p id="computerScore">0</p>
+      </div>
+    </div>
+
+    <!-- Choices -->
+    <div class="choices">
+      <button onclick="playGame('rock')">🪨 Rock</button>
+      <button onclick="playGame('paper')">📄 Paper</button>
+      <button onclick="playGame('scissors')">✂️ Scissors</button>
+    </div>
+
+    <!-- Results -->
+    <div class="results">
+      <h2 id="resultMessage">Make your move!</h2>
+      <p id="moves"></p>
+    </div>
+
+    <!-- Reset -->
+    <button class="reset-btn" onclick="resetGame()">🔄 Reset Game</button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
